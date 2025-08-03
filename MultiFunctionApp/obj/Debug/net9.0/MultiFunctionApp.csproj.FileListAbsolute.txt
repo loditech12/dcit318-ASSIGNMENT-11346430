@@ -1,0 +1,14 @@
+c:\Users\User\MultiFunctionApp\bin\Debug\net9.0\MultiFunctionApp.exe
+C:\Users\User\MultiFunctionApp\bin\Debug\net9.0\MultiFunctionApp.deps.json
+C:\Users\User\MultiFunctionApp\bin\Debug\net9.0\MultiFunctionApp.runtimeconfig.json
+c:\Users\User\MultiFunctionApp\bin\Debug\net9.0\MultiFunctionApp.dll
+c:\Users\User\MultiFunctionApp\bin\Debug\net9.0\MultiFunctionApp.pdb
+c:\Users\User\MultiFunctionApp\obj\Debug\net9.0\MultiFunctionApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\MultiFunctionApp\obj\Debug\net9.0\MultiFunctionApp.AssemblyInfoInputs.cache
+c:\Users\User\MultiFunctionApp\obj\Debug\net9.0\MultiFunctionApp.AssemblyInfo.cs
+c:\Users\User\MultiFunctionApp\obj\Debug\net9.0\MultiFunctionApp.csproj.CoreCompileInputs.cache
+c:\Users\User\MultiFunctionApp\obj\Debug\net9.0\MultiFunctionApp.dll
+c:\Users\User\MultiFunctionApp\obj\Debug\net9.0\refint\MultiFunctionApp.dll
+c:\Users\User\MultiFunctionApp\obj\Debug\net9.0\MultiFunctionApp.pdb
+C:\Users\User\MultiFunctionApp\obj\Debug\net9.0\MultiFunctionApp.genruntimeconfig.cache
+C:\Users\User\MultiFunctionApp\obj\Debug\net9.0\ref\MultiFunctionApp.dll
